@@ -1,0 +1,5 @@
+model,cv_f1,test_accuracy,test_f1,parameters,selected
+Logistic Regression,0.9324748588325962,0.9133489461358314,0.9313543599257885,{'logisticregression__C': 0.1},False
+Decision Tree,0.9818575882892709,0.9859484777517564,0.9887640449438202,"{'max_depth': None, 'min_samples_leaf': 5}",True
+Random Forest,0.9845077941834264,0.9836065573770492,0.9868667917448405,"{'max_depth': None, 'n_estimators': 200}",True
+Gradient Boosting,0.9852346699300998,0.9824355971896955,0.9859154929577465,"{'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 100}",True

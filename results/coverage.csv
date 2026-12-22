@@ -1,0 +1,10 @@
+model,normalization,count,sum,mean,coverage_pct
+Decision Tree,mad,150,150,1.0,100.0
+Decision Tree,range,150,150,1.0,100.0
+Decision Tree,std,150,150,1.0,100.0
+Gradient Boosting,mad,150,150,1.0,100.0
+Gradient Boosting,range,150,150,1.0,100.0
+Gradient Boosting,std,150,150,1.0,100.0
+Random Forest,mad,150,150,1.0,100.0
+Random Forest,range,150,150,1.0,100.0
+Random Forest,std,150,150,1.0,100.0

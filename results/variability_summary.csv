@@ -1,0 +1,13 @@
+experiment,method_a,method_b,total_applicants,both_found,coverage_disagreement_pct,feature_disagreement_pct,counterfactual_disagreement_pct
+model_variability,Decision Tree,Random Forest,150,150,0.0,2.6666666666666665,2.6666666666666665
+model_variability,Decision Tree,Gradient Boosting,150,150,0.0,2.6666666666666665,2.6666666666666665
+model_variability,Random Forest,Gradient Boosting,150,150,0.0,2.0,2.0
+normalization_variability,Decision Tree - range,Decision Tree - std,150,150,0.0,2.0,2.0
+normalization_variability,Decision Tree - range,Decision Tree - mad,150,150,0.0,1.3333333333333333,1.3333333333333333
+normalization_variability,Decision Tree - std,Decision Tree - mad,150,150,0.0,3.3333333333333335,3.3333333333333335
+normalization_variability,Random Forest - range,Random Forest - std,150,150,0.0,2.0,2.0
+normalization_variability,Random Forest - range,Random Forest - mad,150,150,0.0,2.0,2.0
+normalization_variability,Random Forest - std,Random Forest - mad,150,150,0.0,4.0,4.0
+normalization_variability,Gradient Boosting - range,Gradient Boosting - std,150,150,0.0,2.0,2.0
+normalization_variability,Gradient Boosting - range,Gradient Boosting - mad,150,150,0.0,1.3333333333333333,1.3333333333333333
+normalization_variability,Gradient Boosting - std,Gradient Boosting - mad,150,150,0.0,3.3333333333333335,3.3333333333333335
