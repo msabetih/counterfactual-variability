@@ -1,5 +1,7 @@
 # Counterfactual Variability
 
+GitHub repository: [msabetih/counterfactual-variability](https://github.com/msabetih/counterfactual-variability)
+
 This project looks at counterfactual explanations for loan approval models. A counterfactual explains what small changes could change a model's prediction from rejected to approved.
 
 The project trains several machine learning models and keeps the models with the best performance. It then finds applicants who were rejected by all of the selected models and generates possible counterfactuals for them.
